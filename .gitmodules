@@ -1,0 +1,4 @@
+[submodule "vllm"]
+	path = vllm
+	url = https://github.com/raosukruth/vllm.git
+	branch = embedding-tier
