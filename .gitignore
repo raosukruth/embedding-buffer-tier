@@ -1,3 +1,9 @@
+# macOS
+.DS_Store
+
+# This project
+vllm/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
